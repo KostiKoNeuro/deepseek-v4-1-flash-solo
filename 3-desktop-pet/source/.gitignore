@@ -1,0 +1,7 @@
+.env
+pet.log
+__pycache__/
+*.pyc
+art/raw/
+art/clean/
+art/tests/
