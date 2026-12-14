@@ -22,3 +22,9 @@ DeepSeek V4.1 Flash 1017 через Claude Code на API DeepSeek, максим�
 The model files are unchanged. Dr. Nibbles is a Windows app in Python: unzip `dr-nibbles-pet.zip`, run `python -m pip install -r requirements.txt`, then `pythonw pet.py`.
 
 [Telegram](https://t.me/kostik_neuro) · [YouTube](https://www.youtube.com/@kosti_neuro) · [rating.kostya.app](https://rating.kostya.app)
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).
