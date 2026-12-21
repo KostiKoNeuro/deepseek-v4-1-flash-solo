@@ -1,5 +1,7 @@
 # DeepSeek V4.1 Flash 1017: пять тестов / five tests
 
+**📺 YouTube-канал / YouTube channel:** [Ботанутый Костя](https://www.youtube.com/@kosti_neuro)
+
 [Играть и скачать результаты (RU)](https://kostikoneuro.github.io/deepseek-v4-1-flash-solo/?lang=ru) · [Play the results (EN)](https://kostikoneuro.github.io/deepseek-v4-1-flash-solo/?lang=en)
 
 [Смотреть ролик на YouTube](https://youtu.be/Z3xCnUE_UgM) · [Watch the video (in Russian)](https://youtu.be/Z3xCnUE_UgM)
